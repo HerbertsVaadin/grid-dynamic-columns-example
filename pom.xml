@@ -79,6 +79,11 @@
             <groupId>org.apache.commons</groupId>
             <artifactId>commons-lang3</artifactId>
         </dependency>
+        <dependency>
+            <groupId>org.vaadin.addons.stefan</groupId>
+            <artifactId>clipboard</artifactId>
+            <version>1.0.4</version>
+        </dependency>
 
         <dependency>
             <groupId>com.h2database</groupId>

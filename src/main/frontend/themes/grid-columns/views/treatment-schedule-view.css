@@ -1,0 +1,28 @@
+.treatment-schedule-view {
+  display: block;
+  height: 100%;
+}
+
+.treatment-schedule-view vaadin-grid {
+  height: 100%;
+}
+
+/* Highlight cells that carry an active dosage */
+.treatment-schedule-view vaadin-grid::part(body-cell) {
+  font-size: var(--lumo-font-size-s);
+}
+
+.treatment-schedule-view vaadin-grid::part(has-dosage) {
+  font-weight: 600;
+  color: var(--lumo-primary-text-color);
+}
+
+.treatment-schedule-view .today-header {
+  display: inline-block;
+  background-color: var(--lumo-primary-color);
+  color: var(--lumo-primary-contrast-color);
+  font-weight: 600;
+  padding: var(--lumo-space-xs) var(--lumo-space-s);
+  border-radius: var(--lumo-border-radius-m);
+  font-size: var(--lumo-font-size-s);
+}
